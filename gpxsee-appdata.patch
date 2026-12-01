@@ -1,5 +1,5 @@
---- GPXSee-16.19/pkg/linux/gpxsee.appdata.xml
-+++ GPXSee-16.19/pkg/linux/gpxsee.appdata.xml
+--- GPXSee-16.20/pkg/linux/gpxsee.appdata.xml
++++ GPXSee-16.20/pkg/linux/gpxsee.appdata.xml
 @@ -1,6 +1,9 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<component type="desktop">
@@ -12,7 +12,7 @@
  	<metadata_license>MIT</metadata_license>
  	<project_license>GPL-3.0</project_license>
  
-@@ -43,88 +46,139 @@
+@@ -43,88 +46,150 @@
  	<screenshots>
  		<screenshot type="default">
  			<image>https://www.gpxsee.org/gallery/linux.png</image>
@@ -120,6 +120,17 @@
 +	<content_rating type="oars-1.1"/>
 +
 +	<releases>
++		<release version="16.20" date="2026-11-23">
++			<url type="details">https://github.com/tumic0/GPXSee/releases/tag/16.20</url>
++			<description>
++			<p>Changes</p>
++				<ul>
++					<li>Improved Mapsforge maps performance and style.</li>
++					<li>Added a "back to the calling process" button when launched from an intent on Android.</li>
++					<li>Video playback fixes on Android.</li>
++				</ul>
++			</description>
++		</release>
 +		<release version="16.19" date="2026-10-26">
 +			<url type="details">https://github.com/tumic0/GPXSee/releases/tag/16.19</url>
 +			<description>
