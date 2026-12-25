@@ -21,7 +21,7 @@ modules:
       - lrelease gpxsee.pro
     sources:
       - type: archive
-        url: https://github.com/tumic0/GPXSee/archive/refs/tags/16.20.tar.gz
-        sha256: 36370012026f74d5e36cad6b05ea5c158339da0688c47b61f444cd25606307a2
+        url: https://github.com/tumic0/GPXSee/archive/refs/tags/16.21.tar.gz
+        sha256: d1d012b0cecf6688a56f8c82f91f49eb5fee789e1c5f8f6c9f1050852c920ae8
       - type: patch
         path: gpxsee-appdata.patch

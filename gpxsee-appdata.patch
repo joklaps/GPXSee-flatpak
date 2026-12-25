@@ -1,5 +1,5 @@
---- GPXSee-16.20/pkg/linux/gpxsee.appdata.xml
-+++ GPXSee-16.20/pkg/linux/gpxsee.appdata.xml
+--- GPXSee-16.21/pkg/linux/gpxsee.appdata.xml
++++ GPXSee-16.21/pkg/linux/gpxsee.appdata.xml
 @@ -1,6 +1,9 @@
 -<?xml version="1.0" encoding="UTF-8"?>
 -<component type="desktop">
@@ -12,7 +12,7 @@
  	<metadata_license>MIT</metadata_license>
  	<project_license>GPL-3.0</project_license>
  
-@@ -43,88 +46,150 @@
+@@ -43,88 +46,162 @@
  	<screenshots>
  		<screenshot type="default">
  			<image>https://www.gpxsee.org/gallery/linux.png</image>
@@ -120,6 +120,18 @@
 +	<content_rating type="oars-1.1"/>
 +
 +	<releases>
++		<release version="16.21" date="2026-12-10">
++			<url type="details">https://github.com/tumic0/GPXSee/releases/tag/16.21</url>
++			<description>
++			<p>Changes</p>
++				<ul>
++					<li>Fixed broken transformation matrix setup on some GeoTIFF images.</li>
++					<li>Improved rendering performance of Mapsforge and ENC maps.</li>
++					<li>Improved nautical charts rendering (ENC and IMG maps).</li>
++					<li>The source of the graph data is now provided when multiple sources are possible.</li>
++				</ul>
++			</description>
++		</release>
 +		<release version="16.20" date="2026-11-23">
 +			<url type="details">https://github.com/tumic0/GPXSee/releases/tag/16.20</url>
 +			<description>
